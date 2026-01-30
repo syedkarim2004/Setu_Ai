@@ -22,8 +22,8 @@ export const ChatContextProvider = ({ children }) => {
   const [isLoading, setIsLoading] = useState(false)
   const [isSidebarOpen, setIsSidebarOpen] = useState(true)
 
-  // API base URL
-  const API_BASE = import.meta.env.VITE_API_URL || 'http://localhost:3002'
+  // API base URL - backend runs on port 3001
+  const API_BASE = import.meta.env.VITE_API_URL || 'http://localhost:3001'
 
   /**
    * Fetch user's chat list for sidebar

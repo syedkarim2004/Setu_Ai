@@ -29,3 +29,4 @@ backend/.env.local
 *.njsproj
 *.sln
 *.sw?
+backend/.env

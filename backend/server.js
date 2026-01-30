@@ -170,7 +170,7 @@ app.use('*', (req, res) => {
   res.status(404).json({ error: 'Route not found' });
 });
 
-const PORT = process.env.PORT || 3002;
+const PORT = process.env.PORT || 3001;
 
 server.listen(PORT, 'localhost', () => {
   logger.info(`🚀 MSME Compliance Backend running on port ${PORT}`);
